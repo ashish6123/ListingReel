@@ -32,7 +32,7 @@ export default function SignupPage() {
     e.preventDefault();
     setLoading(true);
 
-    const { error } = await supabase.auth.signUp({
+    const { data, error } = await supabase.auth.signUp({
       email,
       password,
       options: {
@@ -46,6 +46,14 @@ export default function SignupPage() {
 
     if (error) {
       toast.error(error.message);
+      return;
+    }
+
+    // With email confirmation disabled in Supabase, signUp returns a live session.
+    if (data.session) {
+      toast.success("Account created!");
+      router.push("/dashboard");
+      router.refresh();
       return;
     }
 

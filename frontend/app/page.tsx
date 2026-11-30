@@ -309,6 +309,7 @@ export default async function RootPage() {
           <div className="flex gap-6 text-sm text-gray-500">
             <Link href="/login" className="hover:text-gray-900">Log in</Link>
             <Link href="/signup" className="hover:text-gray-900">Sign up</Link>
+            <Link href="/privacy" className="hover:text-gray-900">Privacy</Link>
           </div>
           <p className="text-xs text-gray-400">© {new Date().getFullYear()} ListingReel. All rights reserved.</p>
         </div>

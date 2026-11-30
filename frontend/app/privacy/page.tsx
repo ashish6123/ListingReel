@@ -142,6 +142,13 @@ export default function PrivacyPage() {
                 {CONTACT_EMAIL}
               </a>
             </p>
+            <p className="mt-3">
+              See also our{" "}
+              <Link href="/terms" className="text-indigo-600 underline hover:text-indigo-800">
+                Terms of Service
+              </Link>
+              .
+            </p>
           </section>
         </div>
       </main>

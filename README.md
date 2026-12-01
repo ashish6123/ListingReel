@@ -147,7 +147,7 @@ No camera. No editing software. No voice talent. No design skills.
 - ✅ Real-time generation progress with animated step indicators
 - ✅ Video card grid with thumbnails, status badges, inline video player, and download
 - ✅ Free tier (3 videos/month, auto-resets monthly) + unlimited Pro tier
-- ✅ Razorpay billing with HMAC signature verification
+- ✅ Razorpay billing (test mode) with HMAC signature verification
 - ✅ Toast notifications for every async event, with retry on failure
 - ✅ Production-hardened: rate limiting, CORS allowlisting, security headers (CSP/X-Frame-Options/etc.), structured request logging, Sentry error tracking
 

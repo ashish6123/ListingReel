@@ -10,6 +10,10 @@ export const metadata: Metadata = {
   title: "ListingReel — Faceless Video Generator for Real Estate Agents",
   description:
     "Turn property listings into ready-to-post vertical videos with AI voiceover and captions in under 3 minutes.",
+  // Google Search Console ownership proof, required for OAuth branding verification. Don't remove.
+  verification: {
+    google: "IX9MXwgvgF8IqGABS9gETJM5BnokNj_UUhsbXgf9t_Y",
+  },
 };
 
 export default function RootLayout({

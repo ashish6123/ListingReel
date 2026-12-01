@@ -1,5 +1,6 @@
 import { redirect } from "next/navigation";
 
+import { Brand } from "@/components/brand";
 import { createClient } from "@/lib/supabase/server";
 import { LogoutButton } from "./logout-button";
 
@@ -19,7 +20,7 @@ export default async function DashboardLayout({
     <div className="min-h-screen bg-muted/40">
       <header className="border-b bg-background">
         <div className="container flex h-14 items-center justify-between">
-          <span className="text-lg font-bold tracking-tight">ListingReel</span>
+          <Brand href="/dashboard" />
           <nav className="flex items-center gap-4">
             <span className="text-sm text-muted-foreground">
               {data.user.email}

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
+import { Brand } from "@/components/brand";
+
 export const metadata: Metadata = {
   title: "Terms of Service — ListingReel",
   description: "The terms that govern your use of ListingReel.",
@@ -14,9 +16,7 @@ export default function TermsPage() {
     <div className="min-h-screen bg-white text-gray-900">
       <header className="border-b border-gray-100">
         <div className="mx-auto flex max-w-3xl items-center justify-between px-6 py-4">
-          <Link href="/" className="text-sm font-semibold">
-            ListingReel
-          </Link>
+          <Brand size="sm" />
           <Link href="/login" className="text-sm text-gray-500 hover:text-gray-900">
             Log in
           </Link>

@@ -6,7 +6,6 @@
 
 [![Live App](https://img.shields.io/badge/Live%20App-listing--reel.vercel.app-4f46e5?style=for-the-badge&logo=vercel&logoColor=white)](https://listing-reel.vercel.app)
 [![API](https://img.shields.io/badge/API-listingreel--backend.onrender.com-0f172a?style=for-the-badge&logo=fastapi&logoColor=white)](https://listingreel-backend.onrender.com/health)
-[![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](#license)
 
 [![Next.js](https://img.shields.io/badge/Next.js%2014-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
@@ -230,7 +229,7 @@ listingreel/
 
 ## 📄 License
 
-MIT
+Copyright (c) 2026 Ashish Ranjan. All rights reserved.
 
 <br/>
 
